@@ -1,0 +1,19 @@
+{
+  "title": "Price with confidence.",
+  "subtitle": "A simple example for your next freelance project.",
+  "rows": [
+    [
+      "10 hours × €30",
+      "€300"
+    ],
+    [
+      "Project expenses",
+      "€50"
+    ],
+    [
+      "Base project cost",
+      "€350"
+    ]
+  ],
+  "cta": "Build clearer client quotes"
+}
