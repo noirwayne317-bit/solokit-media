@@ -1,0 +1,19 @@
+{
+  "title": "Know your deposit.",
+  "subtitle": "Example: a €600 project with 30% upfront.",
+  "rows": [
+    [
+      "Project total",
+      "€600"
+    ],
+    [
+      "30% deposit",
+      "€180"
+    ],
+    [
+      "Remaining balance",
+      "€420"
+    ]
+  ],
+  "cta": "Calculate your next quote"
+}
