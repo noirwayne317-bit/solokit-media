@@ -1,0 +1,19 @@
+{
+  "title": "Not every hour is billable.",
+  "subtitle": "Plan your rate around realistic client hours.",
+  "rows": [
+    [
+      "Weekly work time",
+      "40 h"
+    ],
+    [
+      "Admin and sales",
+      "15 h"
+    ],
+    [
+      "Billable time",
+      "25 h"
+    ]
+  ],
+  "cta": "Make your hours count"
+}
