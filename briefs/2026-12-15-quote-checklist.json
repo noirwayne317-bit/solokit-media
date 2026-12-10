@@ -1,0 +1,19 @@
+{
+  "title": "Before you hit send.",
+  "subtitle": "Three essentials for a clear client quote.",
+  "rows": [
+    [
+      "Deliverables",
+      "List them"
+    ],
+    [
+      "Total price",
+      "Confirm"
+    ],
+    [
+      "Payment terms",
+      "Agree"
+    ]
+  ],
+  "cta": "Prepare your next quote"
+}
