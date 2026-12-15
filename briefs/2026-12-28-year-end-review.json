@@ -1,0 +1,19 @@
+{
+  "title": "Review your rates.",
+  "subtitle": "Use your recent projects to plan next year.",
+  "rows": [
+    [
+      "Actual hours",
+      "Review"
+    ],
+    [
+      "Project costs",
+      "Track"
+    ],
+    [
+      "Next quote",
+      "Adjust"
+    ]
+  ],
+  "cta": "Start your next quote"
+}
