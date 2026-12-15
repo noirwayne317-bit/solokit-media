@@ -1,0 +1,19 @@
+{
+  "title": "Offer clear options.",
+  "subtitle": "Give clients a choice without discounting.",
+  "rows": [
+    [
+      "Basic scope",
+      "€250"
+    ],
+    [
+      "Expanded scope",
+      "€400"
+    ],
+    [
+      "Full scope",
+      "€600"
+    ]
+  ],
+  "cta": "Calculate each quote"
+}
