@@ -1,0 +1,19 @@
+{
+  "title": "Find your rate floor.",
+  "subtitle": "Example monthly revenue goal: €2,400.",
+  "rows": [
+    [
+      "Revenue goal",
+      "€2,400"
+    ],
+    [
+      "Billable hours",
+      "80 h"
+    ],
+    [
+      "Minimum rate",
+      "€30/h"
+    ]
+  ],
+  "cta": "Price with a plan"
+}
